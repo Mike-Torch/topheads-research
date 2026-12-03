@@ -31,7 +31,7 @@ The grid is generated from the country models, never edited by hand. Between anc
 Tax rules are modelled from public sources for a typical case and are not tax advice. Personal circumstances, local surcharges, treaties and deductions can change the result. VAT is estimated with one spending basket for every country.
 
 ## How to cite
-Torchinsky, M. (2026). *Executive take-home pay and tax burden in 22 cities, 2026 rules.* TOPHEADS. Zenodo. https://doi.org/10.5281/zenodo.24801927
+Torchinsky, M. (2026). *Executive take-home pay and tax burden in 22 cities, 2026 rules.* TOPHEADS. Zenodo. https://doi.org/10.5281/zenodo.24803328
 
 Article: https://topheads.ai/magazine/1/taxes. Author ORCID: https://orcid.org/0009-0006-0379-7379
 

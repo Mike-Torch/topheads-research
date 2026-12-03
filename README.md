@@ -13,15 +13,15 @@ TOPHEADS publishes research on the executive job market, compensation and tax fo
 
 | Folder | What it is | Published in |
 |---|---|---|
-| [`tax-2026/`](tax-2026/) | Executive take-home pay and tax burden in 22 cities across 21 countries, 2026 rules. Gross salary $50K to $1M, employee, family and freelancer series, newcomer tax regimes. | [TOPHEADS Magazine No. 1](https://topheads.ai/magazine/1/taxes); DOI [10.5281/zenodo.24801927](https://doi.org/10.5281/zenodo.24801927) |
+| [`tax-2026/`](tax-2026/) | Executive take-home pay and tax burden in 22 cities across 21 countries, 2026 rules. Gross salary $50K to $1M, employee, family and freelancer series, newcomer tax regimes. | [TOPHEADS Magazine No. 1](https://topheads.ai/magazine/1/taxes); DOI [10.5281/zenodo.24803328](https://doi.org/10.5281/zenodo.24803328) |
 
 More datasets will be added as they are published.
 
 ## How to cite
 
-Torchinsky, M. (2026). *Executive take-home pay and tax burden in 22 cities, 2026 rules.* TOPHEADS. Zenodo. https://doi.org/10.5281/zenodo.24801927
+Torchinsky, M. (2026). *Executive take-home pay and tax burden in 22 cities, 2026 rules.* TOPHEADS. Zenodo. https://doi.org/10.5281/zenodo.24803328
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24801927.svg)](https://doi.org/10.5281/zenodo.24801927)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24803328.svg)](https://doi.org/10.5281/zenodo.24803328)
 
 Author: Mike Torchinsky, ORCID [0009-0006-0379-7379](https://orcid.org/0009-0006-0379-7379).
 

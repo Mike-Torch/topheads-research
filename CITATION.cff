@@ -10,10 +10,10 @@ authors:
     orcid: "https://orcid.org/0009-0006-0379-7379"
 date-released: "2026-12-04"
 license: CC-BY-4.0
-doi: "10.5281/zenodo.24801927"
+doi: "10.5281/zenodo.24803328"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.24801927"
+    value: "10.5281/zenodo.24803328"
     description: "Zenodo record of the dataset"
 url: "https://topheads.ai/magazine/1/taxes"
 repository-code: "https://github.com/Mike-Torch/topheads-research"
