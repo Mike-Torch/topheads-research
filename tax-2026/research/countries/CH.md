@@ -1,0 +1,125 @@
+# Switzerland (CH) — city of Zurich, canton ZH — tax year 2026
+
+Currency: CHF. FX: 1 USD = 0.8411 CHF (Swiss National Bank daily rate 11:00, 24 Nov 2026). Source: https://www.snb.ch/public/en/rss/exchangeRates (SNB RSS, read with curl) → https://www.snb.ch/en/srv/current_interest_exchange_rates#t01 — VERIFIED. Cross-check: BoE 23 Nov 1.0991 CHF/GBP ÷ 1.3025 USD/GBP = 0.8438.
+
+## Parameter table
+| parameter | value | source URL | status | note |
+|---|---|---|---|---|
+| Federal direct tax (DBST) 2026, single tariff (Art. 36(1) DBG) | brackets (income from → tax at start, rate per CHF 100 above): 15,200→0, 0.77; 33,200→138.60, 0.88; 43,500→229.20, 2.64; 58,000→612.00, 2.97; 76,200→1,152.50, 5.94; 82,100→1,502.95, 6.60; 108,900→3,271.75, 8.80; 141,500→6,140.55, 11.00; 185,100→10,936.55, 13.20; 793,900→91,298.15; from 794,000: 11.5% of whole income | https://www.estv.admin.ch/dam/de/sd-web/vFK3ntWLQ4s4/2-215-D-2025-d.pdf (ESTV circular No. 215, 11 Sep 2025) | VERIFIED | adjusted for cold progression for 2026 (LIK +0.06%); bracket arithmetic re-checked |
+| DBST 2026, married tariff (Art. 36(2)) | 29,700→0, 1%; 53,400→237, 2%; 61,300→395, 3%; 79,100→929, 4%; 94,900→1,561, 5%; 108,700→2,251, 6%; 120,600→2,965, 7%; 130,500→3,658, 8%; 138,400→4,290, 9%; 144,300→4,821, 10%; 148,300→5,221, 11%; 150,400→5,452, 12%; 152,400→5,692, 13%; 941,300→108,249; from 941,400: 11.5% flat | same | VERIFIED | |
+| DBST child reduction (Art. 36(2bis)) | CHF 263 off the tax per child | same | VERIFIED | |
+| DBST deductions 2026 | child deduction CHF 6,800 per child; insurance deduction: married 3,700 (with pillar 2/3a contributions), single 1,800, +700 per child; married-couple deduction 2,800 (Art. 35(1)(c)) | same | VERIFIED | P1 single: insurance deduction 1,800 (he pays BVG) |
+| DBST professional expenses (employees) 2026 | "übrige Berufskosten" flat 3% of net salary, min CHF 2,000, max CHF 4,000; commuting max CHF 3,300; meals CHF 15/day up to 3,200 | https://www.estv.admin.ch/dam/de/sd-web/IDqF7pWmXeMb/09-14-2026-de.pdf (ESTV form 9 for 2026) | VERIFIED | model uses only the 3% flat (no commuting, no meal deduction: city worker, assumption) |
+| Canton ZH income tax 2026, Grundtarif (§ 35(1) StG, "einfache Staatssteuer" at 100%) | 0% first 7,000; 2% next 5,000; 3% next 4,800; 4% next 8,000; 5% next 9,700; 6% next 11,200; 7% next 13,100; 8% next 17,600; 9% next 34,000; 10% next 33,700; 11% next 53,300; 12% next 69,300; 13% above 266,700 | https://www.zh.ch/de/politik-staat/gesetze-beschluesse/gesetzessammlung/zhlex-os/erlass-631_1-80-273.html → PDF https://www.notes.zh.ch/appl/zhlex_r.nsf/WebView/46D70B70E90D0F52C1258D110033A244/$File/631.1.pdf (Verordnung über den Ausgleich der kalten Progression ab 1.1.2026, OS 80 p. 273) | VERIFIED (web page; PDF read with curl+pdftotext) | bracket sums check: 266,700 |
+| Canton ZH Verheiratetentarif 2026 (§ 35(2); also single parents) | 0% first 14,100; 2% next 6,400; 3% next 8,100; 4% next 9,800; 5% next 11,200; 6% next 14,500; 7% next 32,200; 8% next 32,400; 9% next 48,500; 10% next 57,900; 11% next 62,900; 12% next 72,600; 13% above 370,600 | same | VERIFIED | sums check: 370,600 |
+| ZH child deduction 2026 (§ 34(1)(a)) | CHF 9,400 per child | same | VERIFIED | |
+| ZH childcare max (§ 31(1)(j)) | CHF 25,300 per child under 14 | same | VERIFIED | not used (spouse at home) |
+| ESTV official tax calculator (used for deductions + Steuerfüsse) | API of https://swisstaxcalculator.estv.admin.ch (API_calculateDetailedTaxes, TaxYear 2026, TaxLocationID 800100000 = 8001 Zürich, no confession). For gross 100,000 single it returns: federal 1,701; canton 4,494; city 5,629; personal tax 24; canton simple tax 4,730 | https://swisstaxcalculator.estv.admin.ch/#/home (official, ESTV) | VERIFIED (queried with curl) | implied Steuerfuss canton 4,494/4,730 = 95%; city 5,629/4,730 = 119% |
+| ZH deductions (from ESTV calculator, 2026) | cantonal insurance-premium/savings-interest deduction: single 2,900; married 5,800; +1,300 per child; professional expenses 3% of net salary (fed and canton) | same | VERIFIED (official calculator output; the StG ZH text § 31(1)(g) itself not opened) | federal: 1,800 single / 3,700 married + 700/child (matches ESTV circular 215) |
+| Canton ZH Steuerfuss 2026 | 95% of simple tax | ESTV calculator (ratio) | VERIFIED via official calculator; zh.ch decision not opened | |
+| City of Zurich Steuerfuss 2026 | 119% of simple tax (no church tax: no denomination) | ESTV calculator (ratio) | VERIFIED via official calculator; Stadt Zürich decision not opened | |
+| Personal tax (Personalsteuer) ZH | CHF 24 per adult taxpayer (married 48) | ESTV calculator | VERIFIED via official calculator | counted as local tax |
+| Rounding | taxable income truncated to full CHF 100 before tariff (fed and canton) | derived: reproduces ESTV calculator exactly (fed 85,173→85,100 → 1,701; canton married 59,773→59,700 → 1,929) | calc | |
+| AHV/IV/EO 2026 (employee and employer) | AHV 8.7% + IV 1.4% + EO 0.5% = 10.6%, split 5.3% employee / 5.3% employer, no ceiling; plus compensation-fund administrative-cost contribution paid by the employer | https://www.ahv-iv.ch/p/2.01.d (leaflet 2.01, Stand 1.1.2026) | VERIFIED (PDF read with curl) | admin-cost contribution not modelled (fund-specific, ≤5% of contributions per leaflet 2.02 for self-employed) |
+| ALV (unemployment insurance) | 2.2% up to CHF 148,200 per employment (1.1% employee + 1.1% employer); no contribution above since 1.1.2023 | https://www.ahv-iv.ch/p/2.08.d (leaflet 2.08, Stand 1.1.2025) ; 2026: https://www.estv.admin.ch/dam/de/sd-web/nuQbhdzXDPm0/qst-berechnungsgrundlagen-2026-de.pdf ("1.10% max. CHF 1'630.20 bis CHF 148'200") | VERIFIED | |
+| Family allowances ZH (Kinderzulage) | CHF 215 per child per month up to the 12th birthday, 268 from 12 to 16; Ausbildungszulage 268 | https://www.ahv-iv.ch/p/6.08.d (leaflet 6.08, Stand 1.1.2025, table already shows 2026 changes for AG/GR) | VERIFIED (2025 edition is the current one; ZH 2026 not separately confirmed) | P2 children 6 and 10 → 2 × 215 × 12 = CHF 5,160/yr |
+| Family allowances financing | employers pay contributions to a family compensation fund (FAK) on AHV wages; rate varies by canton and fund; self-employed pay on income up to 148,200 | https://www.ahv-iv.ch/p/6.08.d | VERIFIED | FAK rate for Zurich: see row below |
+| Self-employed AHV/IV/EO 2026 | 10.0% (AHV 8.1, IV 1.4, EO 0.5) at income ≥ CHF 60,500; sliding scale 5.371%–9.321% below; minimum CHF 530; computed on income less interest on equity; + admin costs ≤5% of contributions | https://www.ahv-iv.ch/p/2.02.d (leaflet 2.02, Stand 1.1.2026) | VERIFIED | self-employed: no ALV, no mandatory UVG, no mandatory BVG (same leaflet) |
+| SVA Zürich contribution table (employer/employee) | AHV/IV/EO 5.3% / 5.3%; ALV 1.1% / 1.1% up to CHF 148,200/yr (12,350/month); administrative-cost contribution "je nach Ausgleichskasse" (employer); Familienzulagen in canton ZH: employer only, rate depends on the FAK — SVA Zürich FAK 1.025% employer, 0 employee | https://svazurich.ch/unsere-produkte/ahv/beitraege/beitragspflicht.html | VERIFIED (cantonal compensation fund page, read with curl) | FAK 1.025% used, applied to all AHV wages (no ceiling for employees per leaflet 6.08) |
+| Mandatory health insurance (KVG/LAMal) premium 2026, city of Zurich (premium region ZH-1) | unweighted mean over insurers, standard model: adult (26+) franchise 300 without accident cover CHF 605.24/month (employee, accident covered via UVG); with accident cover CHF 645.95/month (non-employed spouse); child franchise 0 with accident cover CHF 151.60/month | https://www.priminfo.admin.ch/downloads/praemien_2026.pdf (BAG premium overview 2026, ZH tables p. 572 adults region 1 and p. 596 children region 1) ; region: https://www.priminfo.admin.ch/downloads/praemienregionen_2026.xlsx (Zürich BFS 261 → region 1) | VERIFIED (official BAG data, read with curl; mean computed by me = calc) | NON-TAX: compulsory insurance bought from competing insurers (not a state levy), premium independent of income. National mean 2026 adult = 487.60 − 22.80 = CHF 464.80/month (derived from EDI press release 29.09.2026, https://www.priminfo.admin.ch/downloads/medienmitteilung_2027_DE.pdf) — Zurich city is above it. Income-based premium subsidies (IPV) not modelled |
+| BVG (occupational pension), statutory part, as encoded in the ESTV calculator 2026 | entry: salary > CHF 22,680; coordinated salary = salary (max 90,720) − 26,460, min 3,780; employee pays 5.0% of coordinated salary (age 35–44: 10% credit split 50/50) → max 3,213; above 90,720 the calculator adds 3.5% of salary as an extra-mandatory assumption | derived from https://swisstaxcalculator.estv.admin.ch API outputs (e.g. 40,000 → 677 = 5% × 13,540; 90,720 → 3,213; 22,680 → 0, 22,681 → 189 = 5% × 3,780; 100,000 → 3,538 = 3,213 + 3.5% × 9,280) | VERIFIED via official calculator (derived, = calc); BSV/BVV2 text not opened (pages not found) | model: mandatory part only (5% × coordinated salary employee + equal employer share; employer-share equality = UNVERIFIED, law requires ≥ employee); extra-mandatory 3.5% NOT included. NON-TAX: savings in the person's own pension account. Employee part deductible from taxable income |
+| BVG standard deduction in 2026 withholding tariffs | 6.50% of gross (ESTV assumption from BfS household survey) | https://www.estv.admin.ch/dam/de/sd-web/nuQbhdzXDPm0/qst-berechnungsgrundlagen-2026-de.pdf | VERIFIED | sources disagree on "typical" BVG (calculator ≈ 3.5–5%, QST tables 6.5%); model uses the statutory minimum above |
+| NBU (non-occupational accident insurance, UVG), employee | ESTV QST 2026 assumption: 1.00% of wage up to CHF 148,200 (max 1,482); ESTV calculator default: 0.4% (max 593) | QST doc (above); ESTV calculator | VERIFIED (both official; they disagree) | used 1.00% (QST basis). NON-TAX: compulsory insurance premium paid to Suva/private insurer; deductible (reduces net wage). Employer-paid BU (occupational accident) premium not quantified (insurer/industry-specific) |
+| Quellensteuer (withholding tax) | residents without a C permit (e.g. B permit) are taxed at source by the employer; ordinary subsequent assessment (NOV) can be requested by 31 March of the following year, then applies every year | https://www.estv.admin.ch/de/quellensteuer (FAQ) | VERIFIED (read with curl) | mandatory NOV above CHF 120,000 gross (Art. 89 DBG): UNVERIFIED (not found on opened pages). Model: ordinary assessment (withholding is a prepayment of the same tax; the tables are built on the same tariffs) |
+| VAT (MWST) 2026 | standard 8.1%; reduced 2.6% (food under the Food Act, water, etc.); accommodation 3.8%; rates in force since 1 Jan 2024 | https://www.estv.admin.ch/de/mwst-steuersaetze-schweiz ; https://www.estv.admin.ch/de/mehrwertsteuer | VERIFIED (read with curl) | basket food bucket at 2.6% |
+| VAT exemptions | "Leistungen aus den Bereichen Gesundheit, Bildung, Kultur und Vermietung/Verkauf von Immobilien" exempt | https://www.estv.admin.ch/de/mehrwertsteuer | VERIFIED | residential rent → 0; insurance/finance exemption (Art. 21 MWSTG) not quoted on the opened page — UNVERIFIED but bucket is 0 anyway |
+| VAT registration (P4) | liable once turnover from taxable supplies "im In- und Ausland" reaches CHF 100,000 | https://www.estv.admin.ch/de/mehrwertsteuer | VERIFIED | P4 revenue CHF 84,110 < 100,000 → not liable |
+| P3: special regime | none for a locally hired permanent employee. The Expatriates Ordinance (ExpaV, SR 642.118.3) gives extra deductions only to executives/specialists temporarily seconded by a foreign employer (max. 5 years) | — | UNVERIFIED (ExpaV text not opened; fedlex not reachable) | P3 = P1. Quellensteuer is a collection method, not a regime |
+| DTT with Russia | CH–RU agreement of 15.11.1995: Russia suspended arts. 5–22, 24 and 25b and paras 3–6 of the Protocol (Federal Law No. 598-FZ, item 18) | https://www.consultant.ru/document/cons_doc_LAW_464788/ ; https://pravo.ru/news/247940/ | SECONDARY | |
+
+## Method notes and assumptions
+- Tax year 2026; place of residence and work: city of Zurich (8001), no religious denomination (no church tax), age 35–44 (BVG credit band), employee paid by a Zurich employer, ordinary assessment.
+- Employer layer (tax-like, statutory): AHV/IV/EO 5.3%, ALV 1.1% up to CHF 148,200, family compensation fund FAK 1.025% (SVA Zürich, employer-only in ZH). Not included: compensation-fund administrative costs (fund-specific), occupational-accident (BU) premium (insurer/industry-specific; it is an insurance premium, non-tax).
+- Employee layer (tax-like): AHV/IV/EO 5.3%, ALV 1.1% up to 148,200.
+- Income tax: federal (DBST, national) + canton ZH (95% of simple tax) + city of Zurich (119%) + personal tax CHF 24 per adult (local). Deductions used: employee contributions (AHV, ALV, NBU, BVG), professional expenses flat 3% of net wage (min 2,000, max 4,000), insurance-premium deduction (fed 1,800 / canton 2,900 single; married 3,700 / 5,800 + 700 / 1,300 per child), child deductions (fed 6,800, canton 9,400), married-couple deduction (fed 2,800), federal child credit 263 per child. No commuting, meal or pillar 3a deduction. Taxable income truncated to CHF 100 (this reproduces the ESTV calculator exactly).
+- Withholding tax (Quellensteuer) for B-permit holders is a prepayment computed on the same tariffs; a newcomer can (and above an income limit must — limit not verified) switch to ordinary assessment. We compute ordinary assessment.
+- Non-tax mandatory (separate, not in "total to the state"): KVG basic health insurance premium (compulsory, bought from competing private insurers, flat per person — not a tax), BVG occupational pension statutory minimum (employee 5% + employer 5% of coordinated salary — savings credited to the person's own account), NBU accident insurance (1% up to 148,200). Their employee part reduces taxable income (BVG, NBU) or falls under the capped insurance deduction (KVG).
+- KVG premium used: mean of all insurers' standard-model premiums in premium region ZH-1 (city of Zurich), 2026: adult franchise 300 without accident cover CHF 605.24/month (employee; accidents covered by UVG), adult with accident cover CHF 645.95 (non-working spouse, self-employed), child franchise 0 with accident cover CHF 151.60. Unweighted mean (calc) — BAG's insured-weighted mean for Zurich not found.
+- P2: married couple is taxed jointly (married tariffs). Zurich child allowance CHF 215/month per child under 12 is paid via the employer from the FAK and is universal for employees → counted as a benefit (negative tax), and treated as taxable income (assumption, UNVERIFIED). Income-tested premium subsidies (IPV) not modelled.
+- P3: no regime for a locally hired newcomer; P3 = P1 (ExpaV deductions apply only to temporary secondments — UNVERIFIED).
+- P4: sole proprietor; no simplified/flat regime; tax on profit (revenue − 10% costs) less AHV/IV/EO 10% (base = profit, assumption). No ALV, no mandatory UVG/BVG for the self-employed (AHV leaflet 2.02). Not liable for VAT (turnover CHF 84,110 < 100,000). Residence permit for self-employment of a non-EU national: not verified.
+- VAT basket: rent exempt → 0; food 2.6% → 2.6/102.6; other 8.1% → 8.1/108.1; exempt 0 → VAT = 3.377% of spending, applied to net take-home (after taxes and AHV/ALV, before KVG/BVG/NBU).
+
+## Results (CH model output)
+P3_100k/200k/400k = P1_100k/200k/400k (no regime).
+
+FX 0.8411 CHF per USD (2026-11-24); VAT share of spending 3.377%
+| item | P1_50k | P1_100k | P1_200k | P1_400k | P2_100k | P4_100k |
+|---|---|---|---|---|---|---|
+| Gross (P4: revenue) | CHF 42,055 / $50,000 | CHF 84,110 / $100,000 | CHF 168,220 / $200,000 | CHF 336,440 / $400,000 | CHF 84,110 / $100,000 | CHF 84,110 / $100,000 |
+| Employer contributions | CHF 3,123 / $3,712 | CHF 6,245 / $7,425 | CHF 12,270 / $14,588 | CHF 22,910 / $27,238 | CHF 6,245 / $7,425 | CHF 0 / $0 |
+| Employer cost | CHF 45,178 / $53,712 | CHF 90,355 / $107,425 | CHF 180,490 / $214,588 | CHF 359,350 / $427,238 | CHF 90,355 / $107,425 | CHF 84,110 / $100,000 |
+| Employee contributions (AHV/IV/EO+ALV) | CHF 2,692 / $3,200 | CHF 5,383 / $6,400 | CHF 10,546 / $12,538 | CHF 19,462 / $23,138 | CHF 5,383 / $6,400 | CHF 7,570 / $9,000 |
+| Income tax federal | CHF 148 / $176 | CHF 995 / $1,183 | CHF 6,757 / $8,033 | CHF 26,948 / $32,039 | CHF 0 / $0 | CHF 832 / $989 |
+| Income tax canton+city+personal | CHF 2,130 / $2,532 | CHF 7,553 / $8,979 | CHF 22,890 / $27,214 | CHF 63,524 / $75,525 | CHF 2,995 / $3,561 | CHF 6,508 / $7,738 |
+| Child allowances | CHF 0 / $0 | CHF 0 / $0 | CHF 0 / $0 | CHF 0 / $0 | CHF 5,160 / $6,135 | CHF 0 / $0 |
+| Net take-home | CHF 37,085 / $44,092 | CHF 70,179 / $83,438 | CHF 128,028 / $152,215 | CHF 226,506 / $269,297 | CHF 80,892 / $96,174 | CHF 60,789 / $72,273 |
+| VAT on spending | CHF 1,252 / $1,489 | CHF 2,370 / $2,818 | CHF 4,324 / $5,141 | CHF 7,650 / $9,095 | CHF 2,732 / $3,248 | CHF 2,053 / $2,441 |
+| Total to the state | CHF 9,345 / $11,110 | CHF 22,546 / $26,805 | CHF 56,786 / $67,514 | CHF 140,494 / $167,036 | CHF 12,195 / $14,499 | CHF 16,963 / $20,168 |
+| Net after VAT | CHF 35,833 / $42,602 | CHF 67,809 / $80,620 | CHF 123,704 / $147,074 | CHF 218,856 / $260,202 | CHF 78,160 / $92,926 | CHF 58,736 / $69,832 |
+| Non-tax mandatory (KVG+BVG ee/er+NBU) | CHF 9,243 / $10,989 | CHF 13,869 / $16,489 | CHF 15,171 / $18,037 | CHF 15,171 / $18,037 | CHF 25,259 / $30,031 | CHF 7,751 / $9,216 |
+| State share of employer cost | 20.7% | 24.9% | 31.5% | 39.1% | 13.5% | 20.2% |
+| Net as share of gross | 88.2% | 83.4% | 76.1% | 67.3% | 96.2% | 72.3% |
+| Net after taxes AND non-tax payments (CHF) | 28,622 | 59,193 | 116,070 | 214,548 | 58,516 | 53,038 |
+
+Detail (CHF):
+P1_50k {"AHV_IV_EO_ee": 2228.91, "ALV_ee": 462.6, "AHV_IV_EO_er": 2228.91, "ALV_er": 462.6, "FAK_er": 431.06, "NBU_ee_nontax": 420.55, "BVG_ee_nontax": 779.75, "BVG_er_nontax": 779.75, "KVG_nontax": 7262.88, "family_allowance": 0.0, "net_wage_for_tax": 38163.18, "prof_exp": 2000, "ins_ded_fed": 1800, "ins_ded_canton": 2900, "taxable_fed": 34363.18, "taxable_canton": 33263.18, "fed_tax": 148.28, "simple_tax_zh": 984.0, "canton_tax": 934.8, "city_tax": 1170.96, "personal_tax": 24, "net_after_nontax_person": 28622.26}
+P1_100k {"AHV_IV_EO_ee": 4457.83, "ALV_ee": 925.21, "AHV_IV_EO_er": 4457.83, "ALV_er": 925.21, "FAK_er": 862.13, "NBU_ee_nontax": 841.1, "BVG_ee_nontax": 2882.5, "BVG_er_nontax": 2882.5, "KVG_nontax": 7262.88, "family_allowance": 0.0, "net_wage_for_tax": 75003.36, "prof_exp": 2250.1, "ins_ded_fed": 1800, "ins_ded_canton": 2900, "taxable_fed": 70953.26, "taxable_canton": 69853.26, "fed_tax": 995.13, "simple_tax_zh": 3518.0, "canton_tax": 3342.1, "city_tax": 4186.42, "personal_tax": 24, "net_after_nontax_person": 59192.83}
+P1_200k {"AHV_IV_EO_ee": 8915.66, "ALV_ee": 1630.2, "AHV_IV_EO_er": 8915.66, "ALV_er": 1630.2, "FAK_er": 1724.26, "NBU_ee_nontax": 1482.0, "BVG_ee_nontax": 3213.0, "BVG_er_nontax": 3213.0, "KVG_nontax": 7262.88, "family_allowance": 0.0, "net_wage_for_tax": 152979.14, "prof_exp": 4000, "ins_ded_fed": 1800, "ins_ded_canton": 2900, "taxable_fed": 147179.14, "taxable_canton": 146079.14, "fed_tax": 6756.55, "simple_tax_zh": 10685.0, "canton_tax": 10150.75, "city_tax": 12715.15, "personal_tax": 24, "net_after_nontax_person": 116069.81}
+P1_400k {"AHV_IV_EO_ee": 17831.32, "ALV_ee": 1630.2, "AHV_IV_EO_er": 17831.32, "ALV_er": 1630.2, "FAK_er": 3448.51, "NBU_ee_nontax": 1482.0, "BVG_ee_nontax": 3213.0, "BVG_er_nontax": 3213.0, "KVG_nontax": 7262.88, "family_allowance": 0.0, "net_wage_for_tax": 312283.48, "prof_exp": 4000, "ins_ded_fed": 1800, "ins_ded_canton": 2900, "taxable_fed": 306483.48, "taxable_canton": 305383.48, "fed_tax": 26948.15, "simple_tax_zh": 29673.0, "canton_tax": 28189.35, "city_tax": 35310.87, "personal_tax": 24, "net_after_nontax_person": 214548.23}
+P2_100k {"AHV_IV_EO_ee": 4457.83, "ALV_ee": 925.21, "AHV_IV_EO_er": 4457.83, "ALV_er": 925.21, "FAK_er": 862.13, "NBU_ee_nontax": 841.1, "BVG_ee_nontax": 2882.5, "BVG_er_nontax": 2882.5, "KVG_nontax": 18652.68, "family_allowance": 5160, "net_wage_for_tax": 80163.36, "prof_exp": 2404.9, "ins_ded_fed": 5100, "ins_ded_canton": 8400, "taxable_fed": 56258.46, "taxable_canton": 50558.46, "fed_tax": 0.0, "simple_tax_zh": 1377.0, "canton_tax": 1308.15, "city_tax": 1638.63, "personal_tax": 48, "net_after_nontax_person": 58515.9}
+P4_100k {"revenue": 84110.0, "costs": 8411.0, "profit": 75699.0, "AHV_IV_EO_self": 7569.9, "KVG_nontax": 7751.4, "prof_exp": 0.0, "ins_ded_fed": 2700, "ins_ded_canton": 4350, "taxable_fed": 65429.1, "taxable_canton": 63779.1, "fed_tax": 831.78, "simple_tax_zh": 3030.0, "canton_tax": 2878.5, "city_tax": 3605.7, "personal_tax": 24}
+
+Comp Check employee-side rate (federal+canton+city+personal tax + AHV/IV/EO + ALV) / gross:
+| gross USD | 50k | 100k | 150k | 200k | 300k | 500k | 1000k |
+|---|---|---|---|---|---|---|---|
+| standard | 11.82% | 16.56% | 20.57% | 23.89% | 29.21% | 34.97% | 39.56% |
+
+Cross-check vs ESTV calculator (same net wage as the calculator, i.e. its own BVG/NBU defaults):
+| case | ESTV fed/canton/city | this engine fed/canton/city | diff total CHF |
+|---|---|---|---|
+| P1_50k | 151 / 949 / 1189 | 151 / 949 / 1189 | -0 |
+| P1_100k | 1010 / 3380 / 4234 | 1010 / 3380 / 4234 | +0 |
+| P1_200k | 6559 / 9963 / 12480 | 6559 / 9963 / 12480 | -1 |
+| P1_400k | 25932 / 27238 / 34120 | 25932 / 27238 / 34120 | -0 |
+| P2_100k | 0 / 1086 / 1360 | 0 / 1086 / 1360 | +0 |
+
+The ESTV calculator uses its own defaults for BVG (statutory 5% + an extra 3.5% above CHF 90,720) and NBU (0.4%), so its net wage differs from ours; given the same net wage, this engine reproduces the official federal, cantonal and city tax to the franc (table above). With our own (statutory-minimum BVG, NBU 1%) assumptions, P1 $100k taxes are CHF 995 / 3,342 / 4,186 vs ESTV 1,010 / 3,380 / 4,234 → difference −CHF 100 (−0.12% of gross), caused only by the different BVG/NBU deductions.
+
+### Comp Check anchors vs topheads.ai Comp Check (compcheck_rates.json, key "zurich")
+| gross USD | 50k | 100k | 150k | 200k | 300k | 500k | 1000k |
+|---|---|---|---|---|---|---|---|
+| this research | 11.82% | 16.56% | 20.57% | 23.89% | 29.21% | 34.97% | 39.56% |
+| Comp Check now | 22.64% | 22.64% | 22.64% | 26.02% | 31.00% | 36.57% | 41.33% |
+| diff (pp) | -10.8 | -6.1 | -2.1 | -2.1 | -1.8 | -1.6 | -1.8 |
+
+Comp Check overstates the Zurich employee burden at every level, most at the bottom (flat 22.64% up to $150k vs 11.8–20.6%). Note our rate excludes BVG, NBU and KVG (non-tax); if a reader adds them, Swiss "deductions from pay" look much higher (e.g. P1 $100k: + BVG 2,883 + NBU 841 + KVG 7,263 = CHF 10,987 = 13.1% of gross). P3 regime: none.
+
+## Relocation notes
+- Tax residence: domicile in Switzerland, or stay of 30+ days while working (90+ days without work) — Art. 3 DBG — UNVERIFIED (statute not opened).
+- Worldwide taxation of residents, with foreign business/permanent establishments and foreign real estate excluded but taken into account for the rate (Art. 6 DBG) — UNVERIFIED. Salary from a foreign employer for work done in Switzerland is taxable in Switzerland (not verified as a quote).
+- B-permit holders are taxed at source; C-permit holders and spouses of Swiss/C-permit holders by ordinary assessment (ESTV FAQ, VERIFIED).
+- Russia treaty: CH–RU agreement of 15.11.1995 is in the Russian suspension list; arts. 5–22, 24, 25b and Protocol paras 3–6 suspended by Russia (598-FZ, item 18) — SECONDARY.
+- Healthcare: financed by flat per-person KVG premiums to private insurers (plus cantonal hospital financing and income-tested subsidies from tax money) — premiums are separate from taxes. State pension: AHV pay-as-you-go from the 10.6% payroll contributions (plus federal funds — not verified); second pillar BVG is funded savings.
+
+## Cross-check
+- Official ESTV tax calculator (https://swisstaxcalculator.estv.admin.ch, API queried 25 Nov 2026, tax year 2026, 8001 Zürich): for P1 $100k (gross CHF 84,110) ESTV total tax CHF 8,648 (fed 1,010, canton 3,380, city 4,234, personal 24). Our engine on ESTV's net wage: CHF 8,648 — difference 0. Our full model: CHF 8,548 — difference −CHF 100 / −$119 (0.12 pp of gross), entirely from BVG/NBU assumptions. Same exact match for 50k, 200k, 400k and P2.
+
+## Open questions / unverified
+- BVG thresholds come from the official calculator's behaviour, not from the BVV 2 text; employer BVG share assumed equal to the employee's.
+- NBU 1.0% (ESTV QST basis) vs 0.4% (ESTV calculator) — official sources disagree.
+- Taxability of family allowances assumed (Lohnausweis guidance not opened).
+- CHF 120,000 mandatory ordinary assessment threshold, ExpaV scope, Art. 3/6 DBG: not opened.
+- KVG average is an unweighted insurer mean for region ZH-1.
+- P4: FAK and admin-cost contributions of the self-employed, permit requirements, AHV add-back rule.
+- Did not open: www.ahv-iv.ch, svazurich.ch, notes.zh.ch PDF, publication.pravo.gov.ru — all except the last were read with curl instead.

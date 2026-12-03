@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "Executive take-home pay and tax burden in 22 cities, 2026 rules"
+type: dataset
+authors:
+  - family-names: Torchinsky
+    given-names: Mike
+    affiliation: TOPHEADS
+    website: "https://topheads.ai/about"
+    orcid: "https://orcid.org/0009-0006-0379-7379"
+date-released: "2026-12-04"
+license: CC-BY-4.0
+doi: "10.5281/zenodo.24801927"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24801927"
+    description: "Zenodo record of the dataset"
+url: "https://topheads.ai/magazine/1/taxes"
+repository-code: "https://github.com/Mike-Torch/topheads-research"
+keywords:
+  - executive compensation
+  - take-home pay
+  - income tax
+  - social contributions
+  - relocation
+  - expat tax regimes
+  - TOPHEADS
+abstract: "What a senior employee, a family with one earner and a freelancer keep from a gross salary of $50,000 to $1,000,000 a year in 22 locations across 21 countries under 2026 rules, including newcomer tax regimes. Published in TOPHEADS Magazine No. 1."

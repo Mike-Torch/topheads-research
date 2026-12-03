@@ -1,0 +1,174 @@
+{
+ "country": "Armenia",
+ "city": "Yerevan",
+ "currency": "AMD",
+ "fx_per_usd": 360.47,
+ "fx_date": "2026-11-24",
+ "fx_source": "https://api.cba.am/exchangerates.asmx (ExchangeRatesByDate 2026-11-24)",
+ "profiles": {
+  "P1_50k": {
+   "gross_usd": 50000.0,
+   "employer_contrib_usd": 0.0,
+   "employee_contrib_usd": 858.88,
+   "income_tax_usd": 10000.0,
+   "local_tax_usd": 0.0,
+   "benefits_usd": 0.0,
+   "net_usd": 39141.12,
+   "vat_usd": 3587.94,
+   "total_to_state_usd": 14446.81,
+   "employer_cost_usd": 50000.0,
+   "state_share_of_employer_cost": 0.2889,
+   "net_after_vat_usd": 35553.19,
+   "non_tax_mandatory_usd": 2912.86,
+   "notes": "single; PIT 20% on gross; stamp duty 15,000 AMD/month; universal health insurance premium 10,800 AMD/month (employee, to the state budget, counted as tax); funded pension at cap (non-tax)"
+  },
+  "P1_100k": {
+   "gross_usd": 100000.0,
+   "employer_contrib_usd": 0.0,
+   "employee_contrib_usd": 858.88,
+   "income_tax_usd": 20000.0,
+   "local_tax_usd": 0.0,
+   "benefits_usd": 0.0,
+   "net_usd": 79141.12,
+   "vat_usd": 7254.6,
+   "total_to_state_usd": 28113.48,
+   "employer_cost_usd": 100000.0,
+   "state_share_of_employer_cost": 0.2811,
+   "net_after_vat_usd": 71886.52,
+   "non_tax_mandatory_usd": 2912.86,
+   "notes": "single; PIT 20% on gross; stamp duty 15,000 AMD/month; universal health insurance premium 10,800 AMD/month (employee, to the state budget, counted as tax); funded pension at cap (non-tax)"
+  },
+  "P1_200k": {
+   "gross_usd": 200000.0,
+   "employer_contrib_usd": 0.0,
+   "employee_contrib_usd": 858.88,
+   "income_tax_usd": 40000.0,
+   "local_tax_usd": 0.0,
+   "benefits_usd": 0.0,
+   "net_usd": 159141.12,
+   "vat_usd": 14587.94,
+   "total_to_state_usd": 55446.81,
+   "employer_cost_usd": 200000.0,
+   "state_share_of_employer_cost": 0.2772,
+   "net_after_vat_usd": 144553.19,
+   "non_tax_mandatory_usd": 2912.86,
+   "notes": "single; PIT 20% on gross; stamp duty 15,000 AMD/month; universal health insurance premium 10,800 AMD/month (employee, to the state budget, counted as tax); funded pension at cap (non-tax)"
+  },
+  "P1_400k": {
+   "gross_usd": 400000.0,
+   "employer_contrib_usd": 0.0,
+   "employee_contrib_usd": 858.88,
+   "income_tax_usd": 80000.0,
+   "local_tax_usd": 0.0,
+   "benefits_usd": 0.0,
+   "net_usd": 319141.12,
+   "vat_usd": 29254.6,
+   "total_to_state_usd": 110113.48,
+   "employer_cost_usd": 400000.0,
+   "state_share_of_employer_cost": 0.2753,
+   "net_after_vat_usd": 289886.52,
+   "non_tax_mandatory_usd": 2912.86,
+   "notes": "single; PIT 20% on gross; stamp duty 15,000 AMD/month; universal health insurance premium 10,800 AMD/month (employee, to the state budget, counted as tax); funded pension at cap (non-tax)"
+  },
+  "P2_100k": {
+   "gross_usd": 100000.0,
+   "employer_contrib_usd": 0.0,
+   "employee_contrib_usd": 858.88,
+   "income_tax_usd": 20000.0,
+   "local_tax_usd": 0.0,
+   "benefits_usd": 0.0,
+   "net_usd": 79141.12,
+   "vat_usd": 7254.6,
+   "total_to_state_usd": 28113.48,
+   "employer_cost_usd": 100000.0,
+   "state_share_of_employer_cost": 0.2811,
+   "net_after_vat_usd": 71886.52,
+   "non_tax_mandatory_usd": 2912.86,
+   "notes": "no joint filing, no child allowance, no universal child benefit known"
+  },
+  "P3_100k": {
+   "regime": "none",
+   "notes": "No regime lowering a relocated employee's own tax. Related: certified researchers 10% PIT; high-tech employers recover 60% of PIT for new hires and labour migrants (2025–2031)"
+  },
+  "P3_200k": {
+   "regime": "none",
+   "notes": "No regime lowering a relocated employee's own tax. Related: certified researchers 10% PIT; high-tech employers recover 60% of PIT for new hires and labour migrants (2025–2031)"
+  },
+  "P3_400k": {
+   "regime": "none",
+   "notes": "No regime lowering a relocated employee's own tax. Related: certified researchers 10% PIT; high-tech employers recover 60% of PIT for new hires and labour migrants (2025–2031)"
+  },
+  "P4_100k": {
+   "gross_usd": 100000.0,
+   "employer_contrib_usd": 0.0,
+   "employee_contrib_usd": 692.43,
+   "income_tax_usd": 10000.0,
+   "local_tax_usd": 0.0,
+   "benefits_usd": 0.0,
+   "net_usd": 79307.57,
+   "vat_usd": 7269.86,
+   "total_to_state_usd": 17962.29,
+   "employer_cost_usd": 100000.0,
+   "state_share_of_employer_cost": 0.1796,
+   "net_after_vat_usd": 72037.71,
+   "non_tax_mandatory_usd": 2912.86,
+   "notes": "IE on turnover tax, 10% 'other type of activities' (PwC); 1% if in the High-Tech Registry with >90% high-tech revenue; turnover tax replaces PIT and VAT; funded pension mandatory for IE born after 1974 (non-tax, at the cap); costs 10% reduce net only; IE stamp fee AMD 120,000/yr (base > 12m) and IE health premium AMD 129,600/yr (payable when prior-year turnover >= AMD 2.4m: steady-state freelancer) counted as contributions"
+  },
+  "P4_100k_hitech_alternative": {
+   "gross_usd": 100000.0,
+   "employer_contrib_usd": 0.0,
+   "employee_contrib_usd": 692.43,
+   "income_tax_usd": 1000.0,
+   "local_tax_usd": 0.0,
+   "benefits_usd": 0.0,
+   "net_usd": 88307.57,
+   "vat_usd": 8094.86,
+   "total_to_state_usd": 9787.29,
+   "employer_cost_usd": 100000.0,
+   "state_share_of_employer_cost": 0.0979,
+   "net_after_vat_usd": 80212.71,
+   "non_tax_mandatory_usd": 2912.86,
+   "notes": "IE on turnover tax, 10% 'other type of activities' (PwC); 1% if in the High-Tech Registry with >90% high-tech revenue; turnover tax replaces PIT and VAT; funded pension mandatory for IE born after 1974 (non-tax, at the cap); costs 10% reduce net only; IE stamp fee AMD 120,000/yr (base > 12m) and IE health premium AMD 129,600/yr (payable when prior-year turnover >= AMD 2.4m: steady-state freelancer) counted as contributions"
+  }
+ },
+ "comp_check_employee_rate": {
+  "standard": {
+   "50000": 0.2172,
+   "100000": 0.2086,
+   "150000": 0.2057,
+   "200000": 0.2043,
+   "300000": 0.2029,
+   "500000": 0.2017,
+   "1000000": 0.2009
+  },
+  "regime": null,
+  "regime_name": "none",
+  "pit_only": {
+   "50000": 0.2,
+   "100000": 0.2,
+   "150000": 0.2,
+   "200000": 0.2,
+   "300000": 0.2,
+   "500000": 0.2,
+   "1000000": 0.2
+  },
+  "incl_funded_pension_non_tax": {
+   "50000": 0.2754,
+   "100000": 0.2377,
+   "150000": 0.2251,
+   "200000": 0.2189,
+   "300000": 0.2126,
+   "500000": 0.2075,
+   "1000000": 0.2038
+  }
+ },
+ "unverified": [
+  "Turnover tax 10% for services is PwC (SECONDARY): the opened 2020 Tax Code edition says 5%; current edition not opened",
+  "Health premium for foreign employees applies only with a right of residence (armenian-lawyer.com, secondary)",
+  "Minimum wage AMD 75,000 behind the pension cap 1,125,000: wageindicator (secondary)",
+  "No universal child benefit for children 6 and 10 — not opened",
+  "Residential rent VAT assumed 0; no reduced food VAT rate assumed",
+  "IE pension base not verified",
+  "Foreigners' right to register as IE on turnover tax not verified"
+ ]
+}

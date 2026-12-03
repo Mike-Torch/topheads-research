@@ -1,0 +1,156 @@
+{
+ "country": "Georgia",
+ "city": "Tbilisi",
+ "currency": "GEL",
+ "fx_per_usd": 2.5926,
+ "fx_date": "2026-11-24",
+ "fx_source": "https://nbg.gov.ge/gw/api/ct/monetarypolicy/currencies/en/json/?date=2026-11-24",
+ "profiles": {
+  "P1_50k": {
+   "gross_usd": 50000.0,
+   "employer_contrib_usd": 0.0,
+   "employee_contrib_usd": 0.0,
+   "income_tax_usd": 10000.0,
+   "local_tax_usd": 0.0,
+   "benefits_usd": 0.0,
+   "net_usd": 40000.0,
+   "vat_usd": 3355.93,
+   "total_to_state_usd": 13355.93,
+   "employer_cost_usd": 50000.0,
+   "state_share_of_employer_cost": 0.2671,
+   "net_after_vat_usd": 36644.07,
+   "non_tax_mandatory_usd": 0.0,
+   "notes": "relocant without permanent residence: not in the funded pension scheme"
+  },
+  "P1_100k": {
+   "gross_usd": 100000.0,
+   "employer_contrib_usd": 0.0,
+   "employee_contrib_usd": 0.0,
+   "income_tax_usd": 20000.0,
+   "local_tax_usd": 0.0,
+   "benefits_usd": 0.0,
+   "net_usd": 80000.0,
+   "vat_usd": 6711.86,
+   "total_to_state_usd": 26711.86,
+   "employer_cost_usd": 100000.0,
+   "state_share_of_employer_cost": 0.2671,
+   "net_after_vat_usd": 73288.14,
+   "non_tax_mandatory_usd": 0.0,
+   "notes": "relocant without permanent residence: not in the funded pension scheme"
+  },
+  "P1_200k": {
+   "gross_usd": 200000.0,
+   "employer_contrib_usd": 0.0,
+   "employee_contrib_usd": 0.0,
+   "income_tax_usd": 40000.0,
+   "local_tax_usd": 0.0,
+   "benefits_usd": 0.0,
+   "net_usd": 160000.0,
+   "vat_usd": 13423.73,
+   "total_to_state_usd": 53423.73,
+   "employer_cost_usd": 200000.0,
+   "state_share_of_employer_cost": 0.2671,
+   "net_after_vat_usd": 146576.27,
+   "non_tax_mandatory_usd": 0.0,
+   "notes": "relocant without permanent residence: not in the funded pension scheme"
+  },
+  "P1_400k": {
+   "gross_usd": 400000.0,
+   "employer_contrib_usd": 0.0,
+   "employee_contrib_usd": 0.0,
+   "income_tax_usd": 80000.0,
+   "local_tax_usd": 0.0,
+   "benefits_usd": 0.0,
+   "net_usd": 320000.0,
+   "vat_usd": 26847.46,
+   "total_to_state_usd": 106847.46,
+   "employer_cost_usd": 400000.0,
+   "state_share_of_employer_cost": 0.2671,
+   "net_after_vat_usd": 293152.54,
+   "non_tax_mandatory_usd": 0.0,
+   "notes": "relocant without permanent residence: not in the funded pension scheme"
+  },
+  "P2_100k": {
+   "gross_usd": 100000.0,
+   "employer_contrib_usd": 0.0,
+   "employee_contrib_usd": 0.0,
+   "income_tax_usd": 20000.0,
+   "local_tax_usd": 0.0,
+   "benefits_usd": 0.0,
+   "net_usd": 80000.0,
+   "vat_usd": 6711.86,
+   "total_to_state_usd": 26711.86,
+   "employer_cost_usd": 100000.0,
+   "state_share_of_employer_cost": 0.2671,
+   "net_after_vat_usd": 73288.14,
+   "non_tax_mandatory_usd": 0.0,
+   "notes": "no joint filing, no child allowance, no universal child benefit"
+  },
+  "P3_100k": {
+   "regime": "none",
+   "notes": "Georgia has no tax regime for newly arrived foreigners. Note only: employees of an International Company (IT / maritime services abroad) pay 5% PIT, but this depends on the employer's status, not on the person (PwC Georgia corporate incentives)."
+  },
+  "P3_200k": {
+   "regime": "none",
+   "notes": "Georgia has no tax regime for newly arrived foreigners. Note only: employees of an International Company (IT / maritime services abroad) pay 5% PIT, but this depends on the employer's status, not on the person (PwC Georgia corporate incentives)."
+  },
+  "P3_400k": {
+   "regime": "none",
+   "notes": "Georgia has no tax regime for newly arrived foreigners. Note only: employees of an International Company (IT / maritime services abroad) pay 5% PIT, but this depends on the employer's status, not on the person (PwC Georgia corporate incentives)."
+  },
+  "P4_100k": {
+   "gross_usd": 100000.0,
+   "employer_contrib_usd": 0.0,
+   "employee_contrib_usd": 0.0,
+   "income_tax_usd": 1000.0,
+   "local_tax_usd": 0.0,
+   "benefits_usd": 0.0,
+   "net_usd": 89000.0,
+   "vat_usd": 7466.95,
+   "total_to_state_usd": 8466.95,
+   "employer_cost_usd": 100000.0,
+   "state_share_of_employer_cost": 0.0847,
+   "net_after_vat_usd": 81533.05,
+   "non_tax_mandatory_usd": 0.0,
+   "notes": "IE with small business status, 1% of gross income (Georgian-source, services performed in Georgia); eligible activity assumed (not consulting); no VAT on exported B2B services; pension voluntary for self-employed and not applicable without permanent residence; costs 10% reduce net only"
+  }
+ },
+ "comp_check_employee_rate": {
+  "standard": {
+   "50000": 0.2,
+   "100000": 0.2,
+   "150000": 0.2,
+   "200000": 0.2,
+   "300000": 0.2,
+   "500000": 0.2,
+   "1000000": 0.2
+  },
+  "regime": null,
+  "regime_name": "none",
+  "note_international_company_employee_5pct": {
+   "50000": 0.05,
+   "100000": 0.05,
+   "150000": 0.05,
+   "200000": 0.05,
+   "300000": 0.05,
+   "500000": 0.05,
+   "1000000": 0.05
+  },
+  "pension_participant_income_tax_only": {
+   "50000": 0.196,
+   "100000": 0.196,
+   "150000": 0.196,
+   "200000": 0.196,
+   "300000": 0.196,
+   "500000": 0.196,
+   "1000000": 0.196
+  }
+ },
+ "unverified": [
+  "No universal child benefit (means-tested TSA only) — not opened",
+  "Residential rent VAT treatment: assumed 0 (private landlords, 5% PIT) — exemption article not read",
+  "Small business ineligible activities list (Gov. Resolution 415) — paywalled, Andersen used",
+  "VAT place of supply for exported services — Andersen, not the Tax Code",
+  "Healthcare/state pension financed from general budget — not opened"
+ ]
+}

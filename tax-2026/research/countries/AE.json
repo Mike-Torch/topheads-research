@@ -1,0 +1,140 @@
+{
+ "country": "United Arab Emirates",
+ "city": "Dubai",
+ "currency": "AED",
+ "fx_per_usd": 3.6725,
+ "fx_date": "2026-11-24",
+ "fx_source": "https://centralbank.ae/umbraco/Surface/Exchange/GetExchangeRateAllCurrency?lang=en",
+ "profiles": {
+  "P1_50k": {
+   "gross_usd": 50000,
+   "employer_contrib_usd": 0.0,
+   "employee_contrib_usd": 0.0,
+   "income_tax_usd": 0.0,
+   "local_tax_usd": 0.0,
+   "benefits_usd": 0.0,
+   "net_usd": 50000.0,
+   "vat_usd": 1309.52,
+   "total_to_state_usd": 1309.52,
+   "employer_cost_usd": 50000.0,
+   "state_share_of_employer_cost": 0.0262,
+   "net_after_vat_usd": 48690.48,
+   "non_tax_mandatory_usd": 3123.61,
+   "notes": "No PIT; non-GCC expats not in social security. Non-tax: ILOE AED 60 (employee), employer health insurance AED 700 reference (legal-minimum package; market plan costs more), gratuity accrual 5.833% of salary (employer, deferred wage, assumes all salary is basic)."
+  },
+  "P1_100k": {
+   "gross_usd": 100000,
+   "employer_contrib_usd": 0.0,
+   "employee_contrib_usd": 0.0,
+   "income_tax_usd": 0.0,
+   "local_tax_usd": 0.0,
+   "benefits_usd": 0.0,
+   "net_usd": 100000.0,
+   "vat_usd": 2619.05,
+   "total_to_state_usd": 2619.05,
+   "employer_cost_usd": 100000.0,
+   "state_share_of_employer_cost": 0.0262,
+   "net_after_vat_usd": 97380.95,
+   "non_tax_mandatory_usd": 6056.62,
+   "notes": "No PIT; non-GCC expats not in social security. Non-tax: ILOE AED 120 (employee), employer health insurance AED 700 reference (legal-minimum package; market plan costs more), gratuity accrual 5.833% of salary (employer, deferred wage, assumes all salary is basic)."
+  },
+  "P1_200k": {
+   "gross_usd": 200000,
+   "employer_contrib_usd": 0.0,
+   "employee_contrib_usd": 0.0,
+   "income_tax_usd": 0.0,
+   "local_tax_usd": 0.0,
+   "benefits_usd": 0.0,
+   "net_usd": 200000.0,
+   "vat_usd": 5238.09,
+   "total_to_state_usd": 5238.09,
+   "employer_cost_usd": 200000.0,
+   "state_share_of_employer_cost": 0.0262,
+   "net_after_vat_usd": 194761.91,
+   "non_tax_mandatory_usd": 11889.95,
+   "notes": "No PIT; non-GCC expats not in social security. Non-tax: ILOE AED 120 (employee), employer health insurance AED 700 reference (legal-minimum package; market plan costs more), gratuity accrual 5.833% of salary (employer, deferred wage, assumes all salary is basic)."
+  },
+  "P1_400k": {
+   "gross_usd": 400000,
+   "employer_contrib_usd": 0.0,
+   "employee_contrib_usd": 0.0,
+   "income_tax_usd": 0.0,
+   "local_tax_usd": 0.0,
+   "benefits_usd": 0.0,
+   "net_usd": 400000.0,
+   "vat_usd": 10476.19,
+   "total_to_state_usd": 10476.19,
+   "employer_cost_usd": 400000.0,
+   "state_share_of_employer_cost": 0.0262,
+   "net_after_vat_usd": 389523.81,
+   "non_tax_mandatory_usd": 23556.62,
+   "notes": "No PIT; non-GCC expats not in social security. Non-tax: ILOE AED 120 (employee), employer health insurance AED 700 reference (legal-minimum package; market plan costs more), gratuity accrual 5.833% of salary (employer, deferred wage, assumes all salary is basic)."
+  },
+  "P2_100k": {
+   "gross_usd": 100000,
+   "employer_contrib_usd": 0.0,
+   "employee_contrib_usd": 0.0,
+   "income_tax_usd": 0.0,
+   "local_tax_usd": 0.0,
+   "benefits_usd": 0.0,
+   "net_usd": 100000.0,
+   "vat_usd": 2619.05,
+   "total_to_state_usd": 2619.05,
+   "employer_cost_usd": 100000.0,
+   "state_share_of_employer_cost": 0.0262,
+   "net_after_vat_usd": 97380.95,
+   "non_tax_mandatory_usd": 6628.43,
+   "notes": "No joint filing, no child allowances or universal child benefit for expats: same tax as P1 100k. Non-tax adds dependants' health insurance 3 x AED 700 (reference) paid by the employee as sponsor if the employer plan excludes family."
+  },
+  "P3_100k": {
+   "gross_usd": 100000,
+   "regime": "none",
+   "notes": "No special regime: the UAE levies no personal income tax at all (PwC, reviewed 09.09.2026). Standard figures = P1."
+  },
+  "P3_200k": {
+   "gross_usd": 200000,
+   "regime": "none",
+   "notes": "No special regime: the UAE levies no personal income tax at all (PwC, reviewed 09.09.2026). Standard figures = P1."
+  },
+  "P3_400k": {
+   "gross_usd": 400000,
+   "regime": "none",
+   "notes": "No special regime: the UAE levies no personal income tax at all (PwC, reviewed 09.09.2026). Standard figures = P1."
+  },
+  "P4_100k": {
+   "gross_usd": 100000,
+   "employer_contrib_usd": 0.0,
+   "employee_contrib_usd": 0.0,
+   "income_tax_usd": 0.0,
+   "local_tax_usd": 0.0,
+   "benefits_usd": 0.0,
+   "net_usd": 90000.0,
+   "vat_usd": 2357.14,
+   "total_to_state_usd": 2357.14,
+   "employer_cost_usd": 100000.0,
+   "state_share_of_employer_cost": 0.0236,
+   "net_after_vat_usd": 87642.86,
+   "non_tax_mandatory_usd": 3490.81,
+   "notes": "Freelance permit (e.g. GoFreelance, Dubai free zone) + residence visa. Revenue AED 367,250 < AED 1m: no corporate tax for a natural person; < AED 375,000: VAT registration not mandatory. No social contributions. net = revenue - 10% costs. Non-tax: permit AED 7,520 + visa AED 4,600 + health insurance AED 700 reference, assumed to sit inside the 10% costs (not deducted again)."
+  }
+ },
+ "comp_check_employee_rate": {
+  "standard": {
+   "50000": 0.0,
+   "100000": 0.0,
+   "150000": 0.0,
+   "200000": 0.0,
+   "300000": 0.0,
+   "500000": 0.0,
+   "1000000": 0.0
+  },
+  "regime": null,
+  "regime_name": "none (no personal income tax)"
+ },
+ "unverified": [
+  "Market price of employer health insurance at these salaries (only the AED 550-700 essential-package price is official)",
+  "Gratuity daily-wage formula (we use 21/30 of monthly basic per year) and the share of salary that is 'basic'",
+  "Entry into force of the 2025 Russia-UAE treaty (18.07.2025, effect 01.01.2026) seen only in a blog citing a MinFin notice",
+  "Whether the GoFreelance AED 7,520 package fee is charged every year"
+ ]
+}

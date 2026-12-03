@@ -1,0 +1,137 @@
+{
+ "country": "Russia",
+ "city": "whole country",
+ "currency": "RUB",
+ "fx_per_usd": 82.1488,
+ "fx_date": "2026-11-24",
+ "fx_source": "https://www.cbr.ru/scripts/XML_daily.asp?date_req=24/11/2026",
+ "profiles": {
+  "P1_50k": {
+   "gross_usd": 50000.0,
+   "employer_contrib_usd": 13053.26,
+   "employee_contrib_usd": 0.0,
+   "income_tax_usd": 6915.69,
+   "local_tax_usd": 0.0,
+   "benefits_usd": 0.0,
+   "net_usd": 43084.31,
+   "vat_usd": 3695.23,
+   "total_to_state_usd": 23664.18,
+   "employer_cost_usd": 63053.26,
+   "state_share_of_employer_cost": 0.3753,
+   "net_after_vat_usd": 39389.07,
+   "non_tax_mandatory_usd": 0.0,
+   "notes": "single, resident, standard rules"
+  },
+  "P1_100k": {
+   "gross_usd": 100000.0,
+   "employer_contrib_usd": 20703.26,
+   "employee_contrib_usd": 0.0,
+   "income_tax_usd": 15589.74,
+   "local_tax_usd": 0.0,
+   "benefits_usd": 0.0,
+   "net_usd": 84410.26,
+   "vat_usd": 7239.66,
+   "total_to_state_usd": 43532.65,
+   "employer_cost_usd": 120703.26,
+   "state_share_of_employer_cost": 0.3607,
+   "net_after_vat_usd": 77170.6,
+   "non_tax_mandatory_usd": 0.0,
+   "notes": "single, resident, standard rules"
+  },
+  "P1_200k": {
+   "gross_usd": 200000.0,
+   "employer_contrib_usd": 36003.26,
+   "employee_contrib_usd": 0.0,
+   "income_tax_usd": 33589.74,
+   "local_tax_usd": 0.0,
+   "benefits_usd": 0.0,
+   "net_usd": 166410.26,
+   "vat_usd": 14272.59,
+   "total_to_state_usd": 83865.59,
+   "employer_cost_usd": 236003.26,
+   "state_share_of_employer_cost": 0.3554,
+   "net_after_vat_usd": 152137.67,
+   "non_tax_mandatory_usd": 0.0,
+   "notes": "single, resident, standard rules"
+  },
+  "P1_400k": {
+   "gross_usd": 400000.0,
+   "employer_contrib_usd": 66603.26,
+   "employee_contrib_usd": 0.0,
+   "income_tax_usd": 72720.53,
+   "local_tax_usd": 0.0,
+   "benefits_usd": 0.0,
+   "net_usd": 327279.47,
+   "vat_usd": 28069.95,
+   "total_to_state_usd": 167393.73,
+   "employer_cost_usd": 466603.26,
+   "state_share_of_employer_cost": 0.3587,
+   "net_after_vat_usd": 299209.53,
+   "non_tax_mandatory_usd": 0.0,
+   "notes": "single, resident, standard rules"
+  },
+  "P2_100k": {
+   "gross_usd": 100000.0,
+   "employer_contrib_usd": 20703.26,
+   "employee_contrib_usd": 0.0,
+   "income_tax_usd": 15589.74,
+   "local_tax_usd": 0.0,
+   "benefits_usd": 0.0,
+   "net_usd": 84410.26,
+   "vat_usd": 7239.66,
+   "total_to_state_usd": 43532.65,
+   "employer_cost_usd": 120703.26,
+   "state_share_of_employer_cost": 0.3607,
+   "net_after_vat_usd": 77170.6,
+   "non_tax_mandatory_usd": 0.0,
+   "notes": "one earner; child deduction 0 (cumulative income > 450,000 RUB already in January); семейная налоговая выплата not available (per-capita income far above 1.5 PM); no universal cash child benefit; no joint filing in RF"
+  },
+  "P3_100k": {
+   "regime": "none",
+   "notes": "No special regime for a Russian citizen moving to Russia; the ВКС regime (resident scale for non-residents) is for foreign citizens only"
+  },
+  "P3_200k": {
+   "regime": "none",
+   "notes": "No special regime for a Russian citizen moving to Russia; the ВКС regime (resident scale for non-residents) is for foreign citizens only"
+  },
+  "P3_400k": {
+   "regime": "none",
+   "notes": "No special regime for a Russian citizen moving to Russia; the ВКС regime (resident scale for non-residents) is for foreign citizens only"
+  },
+  "P4_100k": {
+   "gross_usd": 100000.0,
+   "employer_contrib_usd": 0.0,
+   "employee_contrib_usd": 1662.09,
+   "income_tax_usd": 4337.91,
+   "local_tax_usd": 0.0,
+   "benefits_usd": 0.0,
+   "net_usd": 84000.0,
+   "vat_usd": 7204.47,
+   "total_to_state_usd": 13204.47,
+   "employer_cost_usd": 100000.0,
+   "state_share_of_employer_cost": 0.132,
+   "net_after_vat_usd": 76795.53,
+   "non_tax_mandatory_usd": 0.0,
+   "notes": "ИП on УСН 6% (доходы); НПД not available (revenue > 2.4m RUB); no VAT on sales (2025 income ≤ 20m RUB threshold assumed, first year); contributions 57,390 + 1% over 300k reduce УСН tax in full; costs 10% = 10000.00 USD deducted from net, not from the УСН base"
+  }
+ },
+ "comp_check_employee_rate": {
+  "standard": {
+   "50000": 0.1383,
+   "100000": 0.1559,
+   "150000": 0.1639,
+   "200000": 0.1679,
+   "300000": 0.1757,
+   "500000": 0.1854,
+   "1000000": 0.2005
+  },
+  "regime": null,
+  "regime_name": "none for a Russian citizen (ВКС regime applies to foreign citizens only)"
+ },
+ "unverified": [
+  "Universal child benefit: none — единое пособие is means-tested (sfr.gov.ru page not opened); P2 = 0 either way",
+  "P3 regime: none for a Russian citizen in Russia; ВКС (foreign highly qualified specialists) contribution treatment not verified",
+  "НПД treatment of income from foreign clients not verified (НПД not usable at 8.2m RUB anyway)",
+  "Possible postponement of the 2027 УСН VAT threshold cut (buh.ru report) not verified; irrelevant for 2026"
+ ]
+}
